@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Porsuk",
+    "slug": "porsuk-mvp",
+    "scheme": "porsuk",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#0F172A",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.porsuk.app"
+    },
+    "android": {
+      "package": "com.porsuk.app"
+    },
+    "extra": {
+      "supabaseUrl": "",
+      "supabaseAnonKey": "",
+      "firebaseApiKey": "",
+      "firebaseAuthDomain": "",
+      "firebaseProjectId": "",
+      "firebaseStorageBucket": "",
+      "firebaseMessagingSenderId": "",
+      "firebaseAppId": "",
+      "revenueCatAppleKey": "",
+      "revenueCatGoogleKey": ""
+    }
+  }
+}
